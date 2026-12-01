@@ -76,11 +76,11 @@ a{{color:#FFC300}}h1{{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin
 video{{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}}
 summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 :focus-visible{{outline:3px solid #FFC300;outline-offset:3px}}footer{{color:#748CAB;font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://arckhe.club">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-ai-harness">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1>
 <p class="lead">{html.escape(LEAD)}</p>
 {"".join(cards)}
-<footer>Telas refeitas em português e produzidas com o <a href="https://linnoff88-dev.github.io/arckhe-ai-harness/explicavideos/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://arckhe.club">ARCKHé AI</a>.</footer></main>
+<footer>Telas refeitas em português e produzidas com o <a href="https://linnoff88-dev.github.io/arckhe-ai-harness/explicavideos/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-ai-harness">ARCKHé AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
