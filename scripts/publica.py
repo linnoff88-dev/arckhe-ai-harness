@@ -62,25 +62,25 @@ def main():
     if subprocess.run(['gh', 'release', 'view', TAG, '--repo', GH], capture_output=True).returncode:
         notes = stage / 'RELEASE.md'
         notes.write_text(f'{TITLE} — vídeo com avatar e voz do Nei, telas refeitas em português e legendas. Duas versões: quadro branco e telas profissionais.\n\n'
-                         f'Assistir: {PAGES}videos/\n\nProdução: https://linnoff88-dev.github.io/arckhe-ai-harness/explicavideos/guia/ (Explicavideos v2)')
+                         f'Assistir: {PAGES}videos/\n\nProdução: https://linnoff88-dev.github.io/arckhe-ai-harness/guia/ (Explicavideos v2)')
         sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', f'{TITLE} (vídeo v2)', '--notes-file', str(notes))
     have = {a['name']: a['size'] for a in json.loads(sh('gh', 'release', 'view', TAG, '--repo', GH, '--json', 'assets'))['assets']}
     for f in assets:
         if have.get(f.name) != f.stat().st_size:
             print('upload', f.name, flush=True); sh('gh', 'release', 'upload', TAG, str(f), '--repo', GH, '--clobber')
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(TITLE)} · ARCKHé AI</title><meta name="description" content="{html.escape(LEAD)}">
+<title>{html.escape(TITLE)} · ARCKHÉ AI</title><meta name="description" content="{html.escape(LEAD)}">
 <style>:root{{color-scheme:dark}}*{{box-sizing:border-box}}body{{margin:0;background:#0D1321;color:#F0EBD8;font:18px/1.6 system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
 a{{color:#FFC300}}h1{{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4em 0}}h1 b{{color:#FFC300}}.lead{{color:#b9c3d0;max-width:780px}}
 .card{{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}}.card h2{{margin:0 0 4px;font-size:1.3rem}}.card h2 span{{color:#748CAB;font-size:1rem;font-weight:500}}
 video{{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}}
 summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 :focus-visible{{outline:3px solid #FFC300;outline-offset:3px}}footer{{color:#748CAB;font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-ai-harness">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-ai-harness/arckhe-ai-harness">ARCKHÉ AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1>
 <p class="lead">{html.escape(LEAD)}</p>
 {"".join(cards)}
-<footer>Telas refeitas em português e produzidas com o <a href="https://linnoff88-dev.github.io/arckhe-ai-harness/explicavideos/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-ai-harness">ARCKHé AI</a>.</footer></main>
+<footer>Telas refeitas em português e produzidas com o <a href="https://linnoff88-dev.github.io/arckhe-ai-harness/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-ai-harness/arckhe-ai-harness">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)

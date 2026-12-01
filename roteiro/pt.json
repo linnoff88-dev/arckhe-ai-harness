@@ -66,7 +66,7 @@
  "speech": "Juntando tudo, chegamos ao loop do agente. Primeiro ele pensa e decide o próximo passo. Depois age, pedindo uma ferramenta. A permissão confere se pode. A ação roda, de preferência numa sandbox. O resultado é aparado, para guardar só a parte útil. E o agente lê o que aconteceu e por quê. Aí pensa de novo. Esse loop se repete até cumprir o objetivo, e no fim o agente conta o que mudou. Ele se chama ReAct, de reason mais act, raciocinar e agir, e está por baixo da maioria dos agentes de hoje.",
  "svg": null},
 {"chapter": "O que vem por aí", "title": "O que vem por aí", "kind": "steps",
- "labels": ["MCP em mais apps", "times de agentes", "várias versões ao mesmo tempo", "harness que se melhora", "linnoff88-dev.github.io/arckhe-ai-harness"],
+ "labels": ["MCP em mais apps", "times de agentes", "várias versões ao mesmo tempo", "harness que se melhora", "https://linnoff88-dev.github.io/arckhe-ai-harness/arckhe-ai-harness"],
  "takeaway": "Harness é software: qualquer pessoa pode contribuir.",
  "source": "youtube:lNum1UFDYn0@21:45",
  "speech": "E o que vem por aí? Primeiro, MCP em cada vez mais apps, para qualquer IA se conectar a eles. Segundo, times de agentes, em que um planeja, outro constrói, outro revisa e outro testa. Terceiro, rodar várias versões da mesma tarefa ao mesmo tempo e ficar só com a que passou nos testes. E quarto, harnesses que se melhoram sozinhos: eles olham os erros passados e criam regras melhores, pegando falhas mais cedo e com menos trabalho das pessoas. E o melhor: harness é software. Qualquer pessoa pode contribuir. Se você quer aprender a usar Claude Code, Codex e agentes na prática, os projetos e cursos são gratuitos no arckhe ponto club.",
