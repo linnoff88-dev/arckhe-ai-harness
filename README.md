@@ -2,7 +2,7 @@
 
 # AI harness: quem faz o trabalho da IA
 
-Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), com todas as telas refeitas em português, produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-ai-harness/guia/) pelo método refazvideo.
+Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), com todas as telas refeitas em português, produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-ai-harness/) pelo método refazvideo.
 
 **Assistir:** https://linnoff88-dev.github.io/arckhe-ai-harness/videos/
 
