@@ -13,4 +13,4 @@ O modelo sozinho é um cérebro num pote. Quem faz o trabalho no Claude Code e n
 - `roteiro/pt.json`: fala e cenas
 - `scripts/publica.py`: publica o vídeo (release + player)
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai-harness).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai-harness/).
